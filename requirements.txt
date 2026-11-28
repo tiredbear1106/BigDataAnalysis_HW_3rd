@@ -1,0 +1,9 @@
+pandas>=2.0
+numpy
+matplotlib
+seaborn
+scikit-learn>=1.2
+# 선택 (설치하면 해당 분석이 자동 실행됨)
+xgboost
+lightgbm
+shap
