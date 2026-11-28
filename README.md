@@ -14,8 +14,8 @@
 새 노트북에서 아래 코드를 실행합니다. 파일 선택 창에서는 `train.csv`를 선택합니다.
 
 ```python
-!git clone https://github.com/tiredbear1106/BigDataAnalysis_HW3.git
-%cd BigDataAnalysis_HW3
+!git clone https://github.com/tiredbear1106/BigDataAnalysis_HW_3rd.git
+%cd BigDataAnalysis_HW_3rd
 !pip install -q -r requirements.txt
 
 from google.colab import files
